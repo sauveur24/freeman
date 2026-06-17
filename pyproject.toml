@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "freeman"
+version = "0.1.0"
+description = "A utility library for common operations"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["freeman"]
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 0
